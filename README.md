@@ -120,6 +120,15 @@ supported backup is the in-app export.
   export before updating, import after, using the same two buttons.
 
 
+## Sources & references
+
+Full documentation of the Qur'an and Hadith sources, licenses, and reference
+systems (verse keys, hadith numbering, grades, tafsir and knowledge-base
+references) is in **[SOURCES.md](SOURCES.md)**. Inside the app it is also
+available at **Settings → Sources & licenses**. The datasets keep their own
+licenses and attribution — see SOURCES.md §1 and §9 for a known drift note
+about the documents bundled inside the v1.0.4 APK.
+
 ## License
 
 App code: MIT — see `LICENSE`. Bundled Qur'an, translation, hadith and
