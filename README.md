@@ -118,3 +118,10 @@ supported backup is the in-app export.
   imported. Otherwise the old app data is gone.
 - The same backup file also works for future same-signature updates:
   export before updating, import after, using the same two buttons.
+
+
+## License
+
+App code: MIT — see `LICENSE`. Bundled Qur'an, translation, hadith and
+tafsir datasets retain their own terms; see **Sources & licenses** in the
+app and `data/json/sources.json` in the APK.
